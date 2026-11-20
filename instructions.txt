@@ -1,15 +1,6 @@
-## Advanced Software Development – University Group Project
+## Advanced Software Development
 
 This project is an apartment management application developed using **Python** and **Tkinter**.
-
-### Team Members
-
-* Imaan Mohamed
-* Azra Rahman
-* Rodha A Ali
-* Mercy Lang'At
-
----
 
 ## Getting Started
 
