@@ -1,4 +1,3 @@
-#Rodha A Ali - 24023498 
 import customtkinter as ctk
 from tkinter import ttk
 from gui import theme
