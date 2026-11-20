@@ -1,12 +1,5 @@
-# Advanced Software Development University Group Project
+# Advanced Software Development
 ## This project uses Tkinter and Python to develop an apartment management web application. 
-
-A four person project.
-Credits to: 
-- Imaan Mohamed
-- Azra Rahman
-- Rodha A Ali
-- Mercy Lang'At
 
 Check the requirements.txt file to run.
 For login credentials please check loginCredentials.txt
